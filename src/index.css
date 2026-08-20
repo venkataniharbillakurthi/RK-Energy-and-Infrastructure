@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-petal: #c9a227;
+  --color-petal-light: #f0d78c;
+  --color-petal-bright: #f8d890;
+  --color-petal-deep: #8b6420;
+  --color-navy: #1b4f86;
+  --color-navy-deep: #0c1e33;
+  --color-ink: #0b0d12;
+  --color-ink-soft: #12151c;
+  --color-steel: #9aa3b2;
+  --color-silver: #d7dce6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #0b0d12;
+  color: #e8eaef;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-petal) 55%, transparent);
+  color: #0b0d12;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.gold-text {
+  background: linear-gradient(180deg, #f8e7b0 0%, #c9a227 48%, #8b6420 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-border {
+  border-image: linear-gradient(135deg, #f0d78c, #c9a227, #8b6420) 1;
+}
+
+.glass-panel {
+  background: color-mix(in srgb, #12151c 78%, transparent);
+  backdrop-filter: blur(18px);
+  border: 1px solid color-mix(in srgb, var(--color-petal) 18%, transparent);
+}
+
+.petal-glow {
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--color-petal) 28%, transparent),
+    0 0 40px color-mix(in srgb, var(--color-petal) 18%, transparent);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
